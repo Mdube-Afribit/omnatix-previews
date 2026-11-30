@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Spaar on Spares | Auto Spares Johannesburg — concept redesign</title>
+<meta name="description" content="Johannesburg&#39;s trusted auto spares shop. Engine, suspension, panel and electrical parts for all makes, plus a fully functional on-site workshop.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#dd183b;--on-accent:#fff;--bg:#f4f4f1;--ink:#111214;--soft:#e6e6e0;--r:10px;--display:'Bricolage Grotesque',Georgia,serif;--body:'Inter Tight',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:#0d0f12;color:#e8e8e8;font-size:13px;text-align:center;padding:9px 16px}
+.concept a{color:#fff;font-weight:700}
+header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid color-mix(in srgb,var(--ink) 8%,transparent)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.2rem;letter-spacing:-.01em}
+.brand img{height:44px;width:auto;max-width:150px;object-fit:contain}
+.links{display:flex;gap:28px;font-weight:500;font-size:.95rem}
+.links a{text-decoration:none;opacity:.8}.links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;font-size:.95rem;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--accent)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.hero{background:radial-gradient(1200px 600px at 85% 10%, #dd183b55, transparent 60%), linear-gradient(135deg, #12161c, #232a33);color:#fff;min-height:min(82vh,760px);display:flex;align-items:center}
+.hero .wrap{padding:90px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:var(--accent);margin-bottom:18px}
+.hero .eyebrow{color:#fff;opacity:.85;display:inline-flex;gap:10px;align-items:center}
+.hero .eyebrow::before{content:'';width:28px;height:2px;background:var(--accent)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.02em;font-weight:700}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);max-width:15ch;margin-bottom:22px}
+.hero p{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:52ch;opacity:.9;margin-bottom:34px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.strip{background:var(--ink);color:#fff}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;padding:20px 0;font-size:.95rem}
+.strip span{display:inline-flex;gap:10px;align-items:center;opacity:.92}
+.strip svg{color:var(--accent)}
+section{padding:clamp(64px,9vw,120px) 0}
+.head{max-width:640px;margin-bottom:48px}
+.head h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:14px}
+.head p{opacity:.75;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#fff;border-radius:var(--r);padding:32px;border:1px solid color-mix(in srgb,var(--ink) 7%,transparent);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(0,0,0,.25)}
+.card .num{font-family:var(--display);font-size:.95rem;color:var(--accent);font-weight:700;margin-bottom:18px}
+.card h3{font-size:1.35rem;margin-bottom:10px}
+.card p{opacity:.75;font-size:.98rem}
+.about{background:var(--soft)}
+.about .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.about img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
+.about p+p{margin-top:16px}
+.about p{font-size:1.06rem;opacity:.85}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;margin-top:36px}
+.hl div{border-top:2px solid var(--accent);padding-top:16px}
+.hl h3{font-size:1.1rem;margin-bottom:6px;font-family:var(--body);letter-spacing:0}
+.hl p{font-size:.94rem;opacity:.75}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.gallery img{border-radius:calc(var(--r) * .7);aspect-ratio:4/3;object-fit:cover;width:100%}
+.band{background:var(--accent);color:var(--on-accent);text-align:center}
+.band h2{font-size:clamp(2rem,4.5vw,3.4rem);max-width:20ch;margin:0 auto 16px}
+.band p{max-width:56ch;margin:0 auto 30px;opacity:.9;font-size:1.1rem}
+.band .btn{background:var(--on-accent);color:var(--accent)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
+.contact ul{list-style:none;display:grid;gap:18px;margin-top:10px}
+.contact li{display:flex;gap:14px;align-items:flex-start;font-size:1.05rem}
+.contact li svg{color:var(--accent);flex:none;margin-top:4px}
+.contact iframe{width:100%;height:380px;border:0;border-radius:var(--r);filter:grayscale(.2)}
+footer{background:var(--ink);color:#fff;padding:40px 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;opacity:.8}
+.claim{opacity:0;transform:translateY(20px);pointer-events:none;transition:.5s;position:fixed;left:18px;bottom:18px;z-index:90;background:#0d0f12;color:#fff;border-radius:16px;padding:14px 16px;max-width:300px;box-shadow:0 20px 40px -12px rgba(0,0,0,.45);font-size:.88rem;line-height:1.45}
+.claim.show{opacity:1;transform:none;pointer-events:auto}
+.claim b{display:block;font-size:.95rem;margin-bottom:4px}
+.claim a{display:inline-flex;margin-top:10px;background:#fff;color:#0d0f12;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700;gap:6px;align-items:center}
+.claim button{position:absolute;top:6px;right:10px;background:none;border:0;color:#aaa;font-size:18px;cursor:pointer}
+.mobilebar{display:none}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:860px){
+  .links{display:none}
+  .about .wrap,.contact .wrap{grid-template-columns:1fr}
+  .about img{aspect-ratio:4/3}
+  .nav .btn{display:none}
+  .mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:80}
+  .mobilebar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:16px;font-weight:700;text-decoration:none;color:#fff;background:var(--ink)}
+  .mobilebar a+a{background:#1fa855}
+  .claim{bottom:70px;left:12px;right:12px;max-width:none}
+  body{padding-bottom:56px}
+}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for <strong>Spaar on Spares</strong> by OMNATIX — not the official website. <a href="mailto:omnatix@gmail.com?subject=Website%20concept%20for%20Spaar%20on%20Spares&amp;body=Hi%20Marshall%2C%20I%20saw%20the%20new%20website%20concept%20for%20Spaar%20on%20Spares.%20I&#39;d%20like%20to%20chat%20about%20making%20it%20live.">Get this design →</a></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="https://spaaronspares.co.za/wp-content/uploads/2025/04/Untitled-design-20-123x41.png" alt="Spaar on Spares logo" onerror="this.remove()"><span>Spaar on Spares</span></a>
+  <nav class="links"><a href="#services">Our Range</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+27114351220"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> +27 11 435 1220</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Your Trusted Spares Partner</div>
+  <h1>Quality Auto Spares For Every Make And Model</h1>
+  <p>Johannesburg&#39;s trusted source for engine, suspension, panel and electrical spares. Backed by a fully functional on-site workshop.</p>
+  <div class="ctas">
+    <a class="btn" href="https://wa.me/27114351220">Find Your Part <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    <a class="btn ghost" href="#services">Book a Service</a>
+  </div>
+</div></section>
+
+<div class="strip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> +27 11 435 1220</span>
+  <span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg> info@spaaronspares.co.za</span>
+  <span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 38 Augusta Road</span>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="head reveal"><div class="eyebrow">Our Range</div><h2>What We Specialize In</h2><p>A one-stop shop for quality motor spares and expert advice, for mechanics, workshop owners and everyday drivers alike.</p></div>
+  <div class="grid"><article class="card reveal"><div class="num">01</div><h3>Engine Parts</h3><p>Reliable engine components sourced for all vehicle makes and models.</p></article><article class="card reveal"><div class="num">02</div><h3>Suspension</h3><p>Quality suspension parts to keep every vehicle running smoothly.</p></article><article class="card reveal"><div class="num">03</div><h3>Panels</h3><p>Body panels sourced quickly, whatever the make or model.</p></article><article class="card reveal"><div class="num">04</div><h3>Electrical &amp; Accessories</h3><p>Electrical spares and accessories backed by expert advice.</p></article><article class="card reveal"><div class="num">05</div><h3>On-Site Workshop</h3><p>A fully functional workshop on-site, for extra value on every job.</p></article></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="reveal">
+    <div class="eyebrow">About Spaar on Spares</div>
+    <h2 style="font-size:clamp(2rem,4vw,2.9rem);margin-bottom:22px">80 Years Of Combined Experience</h2>
+    <p>We&#39;re one of the biggest motor spares retailers in the south of Johannesburg. Our expert salesmen draw on over 80 years of combined experience to source any auto part you need, for any make or model.</p><p>With a fully functional workshop on-site, you get more value for your money. Whether you&#39;re a mechanic, a workshop owner, or an everyday driver, we&#39;re your one-stop shop for quality spares and honest advice.</p>
+    <div class="hl"><div><h3>80 Years Experience</h3><p>Our salesmen bring decades of combined knowledge to every enquiry.</p></div><div><h3>On-Site Workshop</h3><p>A fully functional workshop means extra value in tough economic times.</p></div><div><h3>All Makes &amp; Models</h3><p>A reliable source of spares, whatever you drive.</p></div></div>
+  </div>
+  
+</div></section>
+
+
+
+<section class="band"><div class="wrap reveal">
+  <h2>Need A Part? Get In Touch</h2>
+  <p>Reach out for expert advice, a specific part, or to book a service at our workshop.</p>
+  <a class="btn" href="https://wa.me/27114351220"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4z"/></svg> Find Your Part</a>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal">
+    <div class="eyebrow">Contact</div>
+    <h2 style="font-size:clamp(2rem,4vw,2.8rem)">Visit or get in touch</h2>
+    <ul>
+      <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+27114351220">+27 11 435 1220</a></li>
+      <li><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4z"/></svg><a href="https://wa.me/27114351220">WhatsApp us</a></li>
+      <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a href="mailto:info@spaaronspares.co.za">info@spaaronspares.co.za</a></li>
+      <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>38 Augusta Road</span></li>
+    </ul>
+  </div>
+  <iframe class="reveal" loading="lazy" title="Map" src="https://maps.google.com/maps?q=Spaar%20on%20Spares%2C%2038%20Augusta%20Road%20Johannesburg%2C%20South%20Africa&output=embed"></iframe>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Spaar on Spares</span><span>Concept design by OMNATIX</span></div></footer>
+
+<div class="mobilebar"><a href="tel:+27114351220"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call</a><a href="https://wa.me/27114351220"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4z"/></svg> WhatsApp</a></div>
+
+<aside class="claim" id="claim"><button aria-label="Close" onclick="this.parentElement.remove()">×</button>
+  <b>Like this new look?</b>This is a free concept we designed for Spaar on Spares. We can make it your live website within 7 days.
+  <br><a href="mailto:omnatix@gmail.com?subject=Website%20concept%20for%20Spaar%20on%20Spares&amp;body=Hi%20Marshall%2C%20I%20saw%20the%20new%20website%20concept%20for%20Spaar%20on%20Spares.%20I&#39;d%20like%20to%20chat%20about%20making%20it%20live.">Claim this design <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+</aside>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>document.getElementById('claim')?.classList.add('show'),7000);
+</script>
+</body>
+</html>
